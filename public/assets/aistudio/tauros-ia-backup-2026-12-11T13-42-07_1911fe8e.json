@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-11T13:42:07.294Z",
+  "app": "tauros-ia-128bit",
+  "deviceProfile": "Linux armv81 · Tauros IA",
+  "alertRules": [
+    {
+      "id": "rule-tension-high",
+      "name": "Umbral de tensión emocional",
+      "polarityTarget": "NEGATIVO",
+      "minConfidence": 95,
+      "severity": "warning",
+      "enabled": true
+    }
+  ],
+  "activeAlerts": [],
+  "sentimentEntries": [],
+  "history": [],
+  "osSettings": {
+    "theme": "128bit-neon",
+    "autoAnalyzeChat": true,
+    "autoAnalyzeLab": true
+  },
+  "checksum": "de4b28ab15935031d80180b8bd73829cc8dce87995c1b483aca764733a90f290"
+}

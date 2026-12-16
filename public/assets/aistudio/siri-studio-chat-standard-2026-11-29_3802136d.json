@@ -1,0 +1,102 @@
+{
+  "exportedAt": "2026-11-29T08:03:17.743Z",
+  "persona": {
+    "id": "standard",
+    "name": "Siri Classic"
+  },
+  "voiceId": "Zephyr",
+  "messageCount": 13,
+  "messages": [
+    {
+      "id": "welcome-standard-1795938293275",
+      "role": "assistant",
+      "speaker": "Siri Classic",
+      "timestamp": "11:44 p.m.",
+      "content": "Hello! I am Siri, your assistant. How can I help you today?"
+    },
+    {
+      "id": "user-1795938341465",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:45 p.m.",
+      "content": "Si codifica más texto"
+    },
+    {
+      "id": "siri-1795938345258",
+      "role": "assistant",
+      "speaker": "Siri Classic",
+      "timestamp": "11:45 p.m.",
+      "content": "¡Con gusto! Envíame el texto y dime qué tipo de codificación necesitas. Estoy lista cuando tú lo estés."
+    },
+    {
+      "id": "user-1795938365879",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:46 p.m.",
+      "content": "Do a dramatic virtual coin toss and announce if it's heads or tails!"
+    },
+    {
+      "id": "user-1795938365882",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:46 p.m.",
+      "content": "Write a 4-line inspirational mantra to help me focus on coding today."
+    },
+    {
+      "id": "siri-1795938368612",
+      "role": "assistant",
+      "speaker": "Siri Classic",
+      "timestamp": "11:46 p.m.",
+      "content": "Here is a little mantra to keep you in the zone today:\n\nOne line of code, one step ahead,\nTrust the logic, follow the thread.\nSilence the noise, let focus flow,\nWatch your ideas come alive and grow.\n\nHappy coding! Let me know if you need anything else."
+    },
+    {
+      "id": "user-1795938368979",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:46 p.m.",
+      "content": "Give me a fun sarcastic reply about why the sky is blue."
+    },
+    {
+      "id": "user-1795938368983",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:46 p.m.",
+      "content": "Tell me a short, witty story about an apple traveling in a spaceship."
+    },
+    {
+      "id": "siri-1795938369740",
+      "role": "assistant",
+      "speaker": "Siri Classic",
+      "timestamp": "11:46 p.m.",
+      "content": "Flipping a shiny coin high into the virtual air... *spin, spin, spin*... and it lands with a flourish! \n\nIt is... **Heads**! \n\nDestiny has spoken."
+    },
+    {
+      "id": "siri-1795938374615",
+      "role": "assistant",
+      "speaker": "Siri Classic",
+      "timestamp": "11:46 p.m.",
+      "content": "Because if it were bright neon pink, taking the atmosphere seriously would be much harder. \n\nThough if you ask a scientist, they'll just tell you sunlight likes showing off its blue wavelengths."
+    },
+    {
+      "id": "siri-1795938384533",
+      "role": "assistant",
+      "speaker": "Siri Classic",
+      "timestamp": "11:46 p.m.",
+      "content": "A Honeycrisp named Mac once snuck aboard a rocket heading to Mars. \n\nFloating effortlessly in zero gravity, Mac chuckled to himself. \"Take that, Isaac Newton!\" he thought, enjoying the ultimate escape from gravity. He spent the afternoon admiring the Milky Way, feeling like the most sophisticated fruit in the cosmos. \n\nThat is, until Commander Sarah opened her lunchbox. \n\nTurns out, even in deep space, you can never quite escape your core destiny."
+    },
+    {
+      "id": "user-1795938782881",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:53 p.m.",
+      "content": "Te puedo pedir algo quiero saber si tú ocuparias"
+    },
+    {
+      "id": "user-1795938874552",
+      "role": "user",
+      "speaker": "You",
+      "timestamp": "11:54 p.m.",
+      "content": "Ocupas algo de que no esté en tu sistema para adaptartelo y que tengas más detalles para mejor tu funcionamiento"
+    }
+  ]
+}

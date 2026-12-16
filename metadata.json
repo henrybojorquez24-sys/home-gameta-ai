@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nexus Design Hub",
+  "description": "AI-powered creative platform with secure cloud storage, real-time collaboration, and integrated subscription tools for professional multimedia content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
